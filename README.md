@@ -3,7 +3,7 @@
 A Rust application that detects claps via microphone and plays a censored sound when detected.
 This project was made for the people who say that only macs can do this. No, engineers can do it as long as they know their tools. ;)
 
-**Demo video:** (Video)[https://github.com/airpods69/smack-check/blob/master/video_2026-03-15_17-08-59.mp4] 
+**Demo video:** [Demo Video](https://github.com/airpods69/smack-check/blob/master/video_2026-03-15_17-08-59.mp4)
 
 ## Prerequisites
 
